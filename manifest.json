@@ -1,0 +1,17 @@
+{
+  "name": "ALVA NETWORK",
+  "short_name": "ALVA NETWORK",
+  "description": "Dasbor Induk Kendali Multi-Toko UMKM",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "1798814834858.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
